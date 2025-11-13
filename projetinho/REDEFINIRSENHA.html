@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⭐ ControlaRotina - Recuperar Senha</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    body {
+      background-color: #e7f3ff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .window {
+      width: 320px;
+      border: 2px solid #73a8ff;
+      border-radius: 8px;
+      background: linear-gradient(180deg, #dceeff, #b8daff);
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .window-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #3c7cff;
+      color: white;
+      padding: 4px 8px;
+      border-top-left-radius: 6px;
+      border-top-right-radius: 6px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .window-buttons button {
+      background: none;
+      border: none;
+      color: white;
+      margin-left: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      padding: 2px 5px;
+      border-radius: 3px;
+    }
+
+    .window-buttons button:hover {
+      background-color: rgba(255,255,255,0.2);
+    }
+
+    .window-content {
+      text-align: center;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #0c3ca7;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input {
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #73a8ff;
+      outline: none;
+      font-size: 14px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    input:focus {
+      border-color: #3c7cff;
+      box-shadow: 0 0 4px #3c7cff;
+    }
+
+    .btn {
+      background-color: #2f80ed;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 0;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background-color: #1b66d4;
+    }
+
+    .links {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #0c3ca7;
+    }
+
+    .links a {
+      color: #0c3ca7;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <div class="window-header">
+      <span class="window-title">⭐ ControlaRotina</span>
+      <div class="window-buttons">
+        <button><i class="bi bi-dash"></i></button>
+        <button><i class="bi bi-square"></i></button>
+        <button><i class="bi bi-x"></i></button>
+      </div>
+    </div>
+
+    <div class="window-content">
+      <h2>⭐ Recuperar Senha</h2>
+      <p style="font-size:13px; color:#0c3ca7; margin-bottom:10px;">
+        Insira o e-mail cadastrado e enviaremos um link para redefinir.
+      </p>
+      <form action="recuperar.php" method="POST">
+        <input type="email" name="email" placeholder="Digite seu e-mail" required>
+        <button type="submit" class="btn">Enviar link</button>
+      </form>
+      <div class="links">
+        <a href="login.html">Voltar ao login</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
